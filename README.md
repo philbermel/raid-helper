@@ -4,16 +4,16 @@ Route planner, roster, composition, BiS lists, loot council and logs for WoW: Fo
 
 ## Put it online with GitHub Pages
 
-1. Create a repository on GitHub and upload `index.html`, `README.md` and the `maps` folder.
+1. Create a repository on GitHub and upload `index.html`, `guild-data.js`, `README.md` and the `maps` folder.
 2. Open **Settings > Pages**.
 3. Under **Build and deployment**, choose **Deploy from a branch**, then `main` and `/ (root)`. Save.
 4. Wait for the link to appear on that page.
 
 ## Where data is saved
 
-The page starts with the guild's roster and the armory gear check from December 26, 2026. Both are in `index.html`.
+The page starts with the guild's own data from `guild-data.js`: roster, raid groups, BiS lists, loot and routes. Replace that file to update it.
 
-Everything you enter stays in the browser you entered it in. Nothing is sent to GitHub. To move a guild between people or computers, use **Copy guild code** and **Load guild code** on the Roster tab. Don't add a guild code to this repository.
+Everything you enter stays in the browser you entered it in. Nothing is sent to GitHub. To move a guild between people or computers, use **Copy guild code** and **Load guild code** on the Roster tab.
 
 ## Data sources
 
