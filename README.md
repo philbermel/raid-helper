@@ -21,4 +21,4 @@ Everything you enter stays in the browser you entered it in. Nothing is sent to 
 - Tank and healer lists: wowtbc.gg
 - Items and drops: wowsims/forever (MIT)
 
-Maps and game names belong to Blizzard Entertainment.
+Maps are by Santiago Reyes (https://sreyesmaps.com/) and are his work. World of Warcraft names belong to Blizzard Entertainment.
